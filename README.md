@@ -1,357 +1,190 @@
-
 # 👋 Hi, I'm Velaga Venkata Karthik
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=850&lines=Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Python+Developer;Deep+Learning+%26+NLP+Enthusiast;Generative+AI+Enthusiast;Always+Learning+%26+Building" alt="Typing SVG"/>
-</p>
+\<h3 align="center">DATA SCIENCE & ANALYTICS | MACHINE LEARNING | DEEP LEARNING | NLP | GENERATIVE AI | PYTHON DEVELOPER\</h3>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/velaga-venkata-karthik-29bb13328/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Karthikvenkat1">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/u/48BUKWaHaS/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-  <a href="mailto:velagavenkatakarthik@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Aspiring+AI%2FML+Engineer;Data+Science+Enthusiast;Generative+AI+%26+NLP+Developer;Building+Practical+AI+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=750\&lines=Aspiring+AI%2FML+Engineer;Data+Science+Enthusiast;Generative+AI+%26+NLP+Developer;Building+Practical+AI+Solutions)" alt="Typing SVG" />
+\</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Karthikvenkat1&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Student-Fourth%20Year-blue?style=for-the-badge](https://img.shields.io/badge/Student-Fourth%20Year-blue?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/University-Parul%20University-purple?style=for-the-badge](https://img.shields.io/badge/University-Parul%20University-purple?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Graduation-2027-success?style=for-the-badge](https://img.shields.io/badge/Graduation-2027-success?style=for-the-badge)" />
+\</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **B.Tech Computer Science & Engineering (Artificial Intelligence)** student at **Parul University**, passionate about Data Science, Machine Learning, Deep Learning, NLP and Generative AI.
+I'm a fourth-year B.Tech Computer Science and Engineering (Artificial Intelligence) student at **Parul University, Vadodara, Gujarat**, passionate about building practical solutions using Artificial Intelligence, Machine Learning, and Data Science.
 
-I enjoy working with data, developing intelligent applications, building machine learning models and solving real-world problems through technology.
-
-- 🎓 **Degree:** B.Tech CSE (Artificial Intelligence)
-- 🏛️ **University:** Parul University
-- 📅 **Expected Graduation:** 2027
-- 📊 **CGPA:** 7.06 / 10
-- 🐍 **Primary Language:** Python
-- 🤖 **Focus Areas:** Data Science, Machine Learning, Deep Learning & NLP
-- 🧩 **Problem Solving:** 150+ LeetCode problems solved
-- 🎯 **Career Interest:** Data Scientist / Machine Learning Engineer
-- 💼 **Looking for:** Data Science and AI/ML Internship Opportunities
+- 🎓 B.Tech CSE (Artificial Intelligence) — Parul University
+- 📍 Vadodara, Gujarat, India
+- 🎯 Actively seeking AI/ML and Data Science internships and job opportunities.
+- 🧠 Interested in Machine Learning, Deep Learning, NLP, Generative AI, and Data Analytics.
+- 💻 Solved **200–300 problems on LeetCode**.
+- 🚀 Enjoy building real-world projects and learning new technologies.
 
 ---
 
-# 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-## 👨‍💻 Programming Languages
+### Programming Languages
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js,sql](https://skillicons.dev/icons?i=python,java,js,sql)" />
+\</p>
 
-## 📊 Data Science & Analytics
+### AI, Machine Learning & Data Science
 
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn)" />
+\</p>
 
-- Exploratory Data Analysis (EDA)
-- Data Cleaning & Preprocessing
-- Feature Engineering
-- Data Visualization
-- Statistical Analysis
-- Model Evaluation
+`Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `EDA` · `LSTM` · `Transformers` · `NLP` · `Sentence Transformers` · `Generative AI` · `RAG`
 
-## 🤖 Machine Learning
+### Backend & Frontend Development
 
-<p>
-  <img src="https://img.shields.io/badge/Regression-2F81F7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Classification-2F81F7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Clustering-2F81F7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Decision_Trees-2F81F7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Random_Forest-2F81F7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SVM-2F81F7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/KNN-2F81F7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/K--Means-2F81F7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/PCA-2F81F7?style=for-the-badge"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,flask,streamlit,react,nextjs,nodejs,express,html,css,tailwind](https://skillicons.dev/icons?i=fastapi,flask,streamlit,react,nextjs,nodejs,express,html,css,tailwind)" />
+\</p>
 
-- Supervised & Unsupervised Learning
-- Cross Validation
-- Hyperparameter Tuning
-- Model Optimization
-- Model Evaluation
+### Databases & Cloud
 
-## 🧠 Deep Learning & NLP
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,supabase,aws,azure](https://skillicons.dev/icons?i=mysql,mongodb,supabase,aws,azure)" />
+\</p>
 
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/NLTK-4B8BBE?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge"/>
-</p>
+### Tools & Platforms
 
-- Artificial Neural Networks
-- CNN, RNN, LSTM & GRU
-- Transformers
-- Text Preprocessing
-- Word Embeddings
-- Sentiment Analysis
-- Text Classification
-- Text Summarization
-- T5 Models
-
-## ✨ Generative AI
-
-<p>
-  <img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Prompt_Engineering-8A2BE2?style=for-the-badge"/>
-</p>
-
-- Large Language Models (LLMs)
-- Prompt Engineering
-- Retrieval-Augmented Generation (RAG)
-- Generative AI Applications
-- AI API Integration
-
-## 🌐 Web & Backend Development
-
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-</p>
-
-## 🗄️ Databases
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-</p>
-
-## 🔧 Tools & Platforms
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,linux,docker)" />
+\</p>
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## 1. 🤖 AI Resume ATS Analyzer
+### 1. AI Resume ATS Analyzer
 
-An AI-powered resume analysis application that evaluates resumes against job descriptions and provides ATS compatibility insights and improvement suggestions.
+An AI-powered application that analyzes resumes against job descriptions and provides ATS compatibility feedback.
 
-**Key Features**
-- Resume PDF and DOCX parsing
-- Resume and job description matching
-- ATS compatibility analysis
-- NLP-based skill extraction
-- AI-generated improvement suggestions
-- Resume analysis reports
-- User authentication and analysis history
+- Resume parsing and information extraction.
+- NLP-based resume and job-description matching.
+- AI-generated suggestions for improving resumes.
+- PDF report generation and user authentication.
 
-**Tech Stack:** Python, FastAPI, Streamlit, spaCy, Sentence Transformers, Scikit-learn, Groq LLM, Supabase.
+**Technologies:** Python, FastAPI, Streamlit, spaCy, Sentence Transformers, Groq, Supabase.
 
----
+### 2. Spot – AI-Powered Event Management Platform
 
-## 2. 🎬 Movie Review Sentiment Classifier
+A full-stack event management platform that simplifies event creation, discovery, booking, and ticket verification.
 
-An NLP-based application that predicts whether a movie review is positive or negative using an LSTM deep learning model.
+- AI-powered event creation.
+- Event browsing and booking management.
+- QR-based ticket generation and verification.
+- Payment integration and role-based access.
 
-**Key Features**
-- Text preprocessing and cleaning
-- Tokenization and sequence padding
-- Word embeddings
-- LSTM-based sentiment classification
-- Model evaluation
+**Technologies:** React, Next.js, Convex, Clerk, Node.js, MongoDB, Gemini AI, Tailwind CSS.
 
-**Tech Stack:** Python, TensorFlow, Keras, LSTM, NLTK.
+- [GitHub Repository](https://github.com/Karthikvenkat1/AI-Based-Event-Management-Platform)
+- [Live Demo](https://spott-ai-event-organizer-i2iz.vercel.app/)
 
-🔗 [GitHub Repository](https://github.com/Karthikvenkat1/Moive_Review_Classifier)
+### 3. AI Real-Time Gym Coach
 
----
+An AI-powered fitness application designed to provide real-time exercise tracking and workout feedback.
 
-## 3. 🎟️ AI-Based Event Management Platform
+- Webcam-based exercise monitoring.
+- Exercise tracking and repetition counting.
+- Real-time workout feedback.
 
-A full-stack event management application integrating modern web technologies and Generative AI.
+**Technologies:** Python, Streamlit, Computer Vision.
 
-**Key Features**
-- Event discovery and registration
-- QR-based ticket booking
-- QR ticket verification
-- Gemini AI-powered event creation
-- Personalized event recommendations
-- Organizer dashboard
-- Booking management
+- [GitHub Repository](https://github.com/Karthikvenkat1/AI-REALTIME-GYM-COACH)
 
-**Tech Stack:** React, Next.js, Node.js, Express.js, MongoDB, Gemini AI.
+### 4. Movie Review Sentiment Classifier
 
-🔗 [GitHub Repository](https://github.com/Karthikvenkat1/AI-Based-Event-Management-Platform)
+A deep learning application that classifies movie reviews into positive and negative sentiments.
 
-🔗 [Live Demo](https://spott-ai-event-organizer-i2iz.vercel.app/)
+- Text preprocessing and sentiment classification.
+- LSTM-based deep learning model.
+- Trained using a dataset of 50,000 movie reviews.
 
----
+**Technologies:** Python, TensorFlow, Keras, LSTM, Flask.
 
-## 4. 📝 Text Summarization Using T5
+- [GitHub Repository](https://github.com/Karthikvenkat1/Moive_Review_Classifier)
 
-An abstractive NLP application that generates concise summaries from longer conversations using the T5-small Transformer model.
+### 5. T5-Small Text Summarizer
 
-**Key Features**
-- Text preprocessing
-- Tokenization
-- Transformer-based NLP
-- Model fine-tuning
-- Beam-search decoding
+An NLP application that generates concise summaries from longer conversations and text.
 
-**Tech Stack:** Python, PyTorch, Hugging Face Transformers, T5, Pandas.
+- Transformer-based text summarization.
+- Fine-tuned T5-small model.
+- FastAPI-based application.
 
-🔗 [GitHub Repository](https://github.com/Karthikvenkat1/Text-Summarization-Using-T5)
+**Technologies:** Python, Hugging Face Transformers, T5, FastAPI.
+
+### 6. Price Drop Alert
+
+A Python automation project designed to monitor product prices and identify price drops.
+
+**Technologies:** Python, Web Scraping, Automation.
+
+- [GitHub Repository](https://github.com/Karthikvenkat1/PRICE_DROP_ALERT)
 
 ---
 
-## 5. 📉 Price Drop Email Alert System
+## 🏆 Certifications & Achievements
 
-A Python-based automation application that monitors product prices and sends email notifications when prices fall below a user-defined threshold.
-
-**Key Features**
-- Product price tracking
-- Web scraping
-- Price comparison
-- Scheduled monitoring
-- Automated email notifications
-
-**Tech Stack:** Python, FastAPI, SQLAlchemy, BeautifulSoup, APScheduler, Gmail SMTP.
-
-🔗 [GitHub Repository](https://github.com/Karthikvenkat1/PRICE_DROP_ALERT)
+- **NPTEL Elite Certificate** — Introduction to Internet of Things (78%, 4 recommended credits).
+- **MLOps Bootcamp** — 10+ End-to-End ML Projects (51 hours).
+- **Tata Forage** — GenAI Powered Data Analytics Job Simulation.
+- **BSERC** — Def-Space Artificial Intelligence Internship 2026.
+- **AWS Forage** — Solutions Architecture Job Simulation.
+- **Parul University** — Web Development Using React.js (30 hours).
+- Microsoft — Unlocking AI for Everyone (Beginner).
+- TCS iON — Career Edge: Young Professional.
 
 ---
 
-## 6. 🏋️ AI Real-Time Gym Coach
+## 💼 Career Interests
 
-An AI-powered fitness application designed to guide users through workouts, track exercise performance, and provide real-time exercise feedback using computer vision.
+I'm interested in opportunities in:
 
-**Key Features**
-- 🔐 User authentication and login system
-- 🏋️ Multiple exercise selections
-- 📹 Real-time webcam-based exercise tracking
-- 🤖 AI-powered exercise recognition
-- 🔢 Automatic repetition counting
-- 📊 Workout performance tracking
-- 💪 Exercise guidance and feedback
-- 🎯 Personalized workout experience
-
-**Tech Stack:** Python, Streamlit, OpenCV, MediaPipe, Computer Vision, NumPy.
-
-🔗 **GitHub Repository:** [AI Real-Time Gym Coach](https://github.com/Karthikvenkat1/AI-REALTIME-GYM-COACH)
-
-
-# 📜 Certifications & Courses
-
-- 📊 **GenAI Powered Data Analytics** — Forage
-- ☁️ **AZ-900 Microsoft Azure Fundamentals Training** — Udemy
-- 🤖 **Introduction to OpenAI GPT Models** — Infosys Springboard
-- ☁️ **AWS Solutions Architecture Job Simulation** — Forage
-- 🧠 **Apna College Prime 2.0: Machine Learning & Data Science** — In Progress
-- 🎓 **Infosys Springboard Virtual Internship 6.0 — Artificial Intelligence**
+- Artificial Intelligence & Machine Learning Engineering
+- Data Science & Data Analytics
+- Generative AI & Natural Language Processing
+- Python Development & Software Engineering
 
 ---
 
-# 🏆 Achievements
+## 📊 GitHub Statistics
 
-- 💻 Solved 200+ Data Structures & Algorithms problems on LeetCode.
-- 🎯 Selected for Infosys Springboard Virtual Internship 6.0 — Artificial Intelligence.
-- 📊 Completed GenAI Powered Data Analytics Job Simulation.
-- ☁️ Completed AZ-900 Microsoft Azure Fundamentals training.
-- 🤖 Developed projects in Machine Learning, NLP, Deep Learning and Generative AI.
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Karthikvenkat1&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Karthikvenkat1\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Karthikvenkat1&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Karthikvenkat1\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Karthikvenkat1&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Karthikvenkat1\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-# 🧩 Problem Solving
+## 💻 Coding Profiles
 
-I regularly practice Data Structures and Algorithms to improve my logical thinking, programming skills and problem-solving abilities.
-
-<p align="center">
-  <a href="https://leetcode.com/u/48BUKWaHaS/">
-    <img src="https://img.shields.io/badge/LeetCode-View_My_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-</p>
-
-- 150+ problems solved
-- Java and Python
-- Data Structures and Algorithms
-- Algorithmic problem solving
+- [LeetCode](https://leetcode.com/u/48BUKWaHaS/) — 200–300 problems solved.
+- [GeeksforGeeks](https://www.geeksforgeeks.org/user/velagavenkatakarthik/)
+- [CodeChef](https://www.codechef.com/)
+- [HackerRank](https://www.hackerrank.com/)
 
 ---
 
-# 📈 GitHub Statistics
+## 🤝 Connect With Me
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Karthikvenkat1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karthikvenkat1&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Karthikvenkat1&theme=tokyonight&hide_border=true"/>
-</p>
+\<p align="left">   \<a href="[https://www.linkedin.com/in/velaga-venkata-karthik-29bb13328/](https://www.linkedin.com/in/velaga-venkata-karthik-29bb13328/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/Karthikvenkat1](https://github.com/Karthikvenkat1)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:velagavenkatakarthik\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />   \</a> \</p>
 
 ---
 
-# 🎯 Current Goals
+\<p align="center">
+&#x20; \<b>💡 Learning, Building, and Growing in AI & Technology.\</b>
+\</p>
 
-- 🔄 Strengthen Python Programming
-- 🔄 Improve SQL and Database Skills
-- 🔄 Practice Data Structures & Algorithms
-- 🔄 Build Real-World Machine Learning Projects
-- 🔄 Improve Data Analytics and Visualization
-- 🔄 Learn Advanced Machine Learning
-- 🔄 Improve Deep Learning and NLP
-- 🔄 Build Generative AI Applications
-- 🎯 Gain Industry Experience through Internships
-- 🎯 Become a Data Scientist / Machine Learning Engineer
-
----
-
-# 🤝 Let's Connect
-
-I'm always interested in connecting with developers, data scientists, AI/ML engineers and technology enthusiasts.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/velaga-venkata-karthik-29bb13328/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Karthikvenkat1">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:velagavenkatakarthik@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <b>⭐ Always Learning | Always Building | Always Improving ⭐</b>
-</p>
+\<p align="center">
+&#x20; \<i>Thanks for visiting my profile! ⭐\</i>
+\</p>
